@@ -196,6 +196,7 @@ See `report.pdf` for the full project report covering architecture, grammar, AST
 | Project Name | Compiler Design DSL             |
 | Subject      | Compiler Design                 |
 | Technology   | Flex, Bison, C, LLVM IR         |
+| Name / RegNo | RA2311026050175                 |
 
 ---
 
